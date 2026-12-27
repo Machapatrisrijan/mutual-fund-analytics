@@ -1,0 +1,88 @@
+=== DAY 1 DATA QUALITY & INGESTION SUMMARY ===
+
+File: 01_fund_master.csv
+  - Shape: 40 rows, 15 columns
+  - Duplicate rows: 0
+  - Columns with missing values: None
+
+File: 02_nav_history.csv
+  - Shape: 46000 rows, 3 columns
+  - Duplicate rows: 0
+  - Columns with missing values: None
+
+File: 03_aum_by_fund_house.csv
+  - Shape: 90 rows, 5 columns
+  - Duplicate rows: 0
+  - Columns with missing values: None
+
+File: 04_monthly_sip_inflows.csv
+  - Shape: 48 rows, 6 columns
+  - Duplicate rows: 0
+  - Columns with missing values: {'yoy_growth_pct': 12}
+
+File: 05_category_inflows.csv
+  - Shape: 144 rows, 3 columns
+  - Duplicate rows: 0
+  - Columns with missing values: None
+
+File: 06_industry_folio_count.csv
+  - Shape: 21 rows, 6 columns
+  - Duplicate rows: 0
+  - Columns with missing values: None
+
+File: 07_scheme_performance.csv
+  - Shape: 40 rows, 19 columns
+  - Duplicate rows: 0
+  - Columns with missing values: None
+
+File: 08_investor_transactions.csv
+  - Shape: 32778 rows, 13 columns
+  - Duplicate rows: 0
+  - Columns with missing values: None
+
+File: 09_portfolio_holdings.csv
+  - Shape: 322 rows, 8 columns
+  - Duplicate rows: 0
+  - Columns with missing values: None
+
+File: 10_benchmark_indices.csv
+  - Shape: 8050 rows, 3 columns
+  - Duplicate rows: 0
+  - Columns with missing values: None
+
+File: live_nav_118632_Nippon_Large_Cap.csv
+  - Shape: 3440 rows, 7 columns
+  - Duplicate rows: 0
+  - Columns with missing values: None
+
+File: live_nav_119092_Axis_Bluechip.csv
+  - Shape: 3706 rows, 7 columns
+  - Duplicate rows: 0
+  - Columns with missing values: None
+
+File: live_nav_119551_SBI_Bluechip.csv
+  - Shape: 3377 rows, 7 columns
+  - Duplicate rows: 0
+  - Columns with missing values: None
+
+File: live_nav_120503_ICICI_Bluechip.csv
+  - Shape: 3449 rows, 7 columns
+  - Duplicate rows: 0
+  - Columns with missing values: None
+
+File: live_nav_120841_Kotak_Bluechip.csv
+  - Shape: 3443 rows, 7 columns
+  - Duplicate rows: 0
+  - Columns with missing values: None
+
+File: live_nav_125497_HDFC_Top_100_Direct.csv
+  - Shape: 3234 rows, 7 columns
+  - Duplicate rows: 0
+  - Columns with missing values: None
+
+
+=== AMFI CODE VALIDATION ===
+Total codes in fund_master: 40
+Total codes in nav_history: 40
+Codes in fund_master missing from nav_history (0): []
+Orphan codes in nav_history not in fund_master (0): []
